@@ -1,0 +1,3 @@
+split,remote_file,local_file,bytes,revision
+train,yelp_review_full/train-00000-of-00001.parquet,train-00000.parquet,299436850,c1f9ee939b7d05667af864ee1cb066393154bf85
+test,yelp_review_full/test-00000-of-00001.parquet,test-00000.parquet,23515519,c1f9ee939b7d05667af864ee1cb066393154bf85

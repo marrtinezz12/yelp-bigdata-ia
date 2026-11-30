@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "duckdb": {
+      "command": "uvx",
+      "args": [
+        "--python",
+        "3.12",
+        "mcp-server-motherduck==1.1.1",
+        "--db-path",
+        "data/yelp.duckdb",
+        "--read-only"
+      ]
+    }
+  }
+}

@@ -1,0 +1,3 @@
+split,rows_parquet,rows_reviews_raw,rows_reviews,sample_per_split
+train,650000,650000,650000,completo
+test,50000,50000,50000,completo

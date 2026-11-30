@@ -1,0 +1,9 @@
+comprobacion,esperado,obtenido,ok,detalle
+Total train: suma de n por estrellas = filas preparadas,650000,650000,True,
+Total test: suma de n por estrellas = filas preparadas,50000,50000,True,
+stars = label + 1 en todas las filas,0,0,True,
+stars solo toma valores 1..5,[],[],True,
+n_words SQL = recuento en Python (muestra),0,0,True,n_muestra=4000
+Medianas de palabras por estrellas (train): SQL = pandas,0,0.0,True,
+Medianas de palabras por estrellas (test): SQL = pandas,0,0.0,True,
+Exclamaciones por 1.000 palabras: SQL = pandas,0,0.0,True,

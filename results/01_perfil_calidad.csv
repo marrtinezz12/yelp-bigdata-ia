@@ -1,0 +1,3 @@
+split,n,label_min,label_max,n_nulos,n_vacios,n_filas_texto_exacto_repetido,n_filas_texto_limpio_repetido,n_filas_texto_limpio_en_train_y_test,n_con_saltos_literales,pct_con_saltos_literales,n_con_saltos_reales,n_con_comillas_escapadas,n_menos_de_20_palabras,palabras_min,palabras_max,caracteres_max
+train,650000,0,4,0,0,0,110,13,325654,50.1,0,116943,35354,1,1052,5465
+test,50000,0,4,0,0,0,0,12,25130,50.26,0,9047,2663,1,1011,5185

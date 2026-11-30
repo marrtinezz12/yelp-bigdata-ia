@@ -1,0 +1,12 @@
+[project]
+name = "yelp-longitud-valoracion"
+version = "1.0.0"
+description = "¿Escribe más la gente cuando está descontenta? Análisis reproducible de Yelp/yelp_review_full con DuckDB"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "duckdb==1.5.6",  # misma versión que mcp-server-motherduck 1.1.1: si no, el MCP no puede abrir data/yelp.duckdb
+    "pandas>=2.2",
+    "pyarrow>=17",
+    "huggingface-hub>=0.25",
+]

@@ -1,0 +1,12 @@
+# Los datos no se suben: se descargan con scripts/download.py
+data/
+*.duckdb
+*.duckdb.wal
+
+# Configuración MCP local (puede contener rutas de tu ordenador)
+.mcp.json
+
+# Python / uv
+.venv/
+__pycache__/
+*.pyc
